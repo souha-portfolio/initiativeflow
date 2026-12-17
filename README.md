@@ -2,6 +2,20 @@
 
 A student-built demonstration prototype for tracking digital transformation initiatives.
 
+
+## 🚀 Live Demo
+
+Try InitiativeFlow here:
+
+**[Open InitiativeFlow](https://initiativeflow-gjsf4xl5p5zkzjrsiffeei.streamlit.app/)**
+
+You can explore the dashboard, manage digital transformation initiatives, track progress, and test the AI-assisted analysis workflow.
+
+## 💻 Source Code
+
+[View the GitHub Repository](https://github.com/souha-portfolio/initiativeflow)
+
+
 ## Features
 - Portfolio dashboard with initiative KPIs and charts
 - Add, update, and delete initiatives
